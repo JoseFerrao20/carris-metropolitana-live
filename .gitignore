@@ -13,3 +13,6 @@ data/
 # Build do frontend (gerado por `npm run build` em frontend/)
 src/cmlive/web/dist/
 frontend/node_modules/
+
+# Pacotes descarregados por engano (ex.: o wheel do shellcheck)
+*.whl
